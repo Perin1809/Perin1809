@@ -19,7 +19,7 @@ I'm a **B.Tech Cybersecurity student** based in Surat, India, focused on **Pytho
 ## Roadmap
 - [x] Build and document the **Cyber Security Daily Brief** automation pipeline
 - [x] Publish hands-on **networking/packet analysis lab** ([`network-traffic-analysis-wireshark`](https://github.com/Perin1809/network-traffic-analysis-wireshark))
-- [ ] Add end-to-end screenshots and continuous CI testing for `cyber-bot`
+- [x] Add end-to-end screenshots and continuous CI testing for `cyber-bot`
 - [ ] Publish hands-on **Linux/security scripting lab**
 
 ## Connect
